@@ -1,6 +1,6 @@
 # Terminal Enthusiast • Open Source Contributor
 
-*"I like terminal prompts"* - and building tools that make developers' lives easier
+_"I like terminal prompts"_ - and building tools that make developers' lives easier
 
 ---
 
@@ -16,24 +16,28 @@ I'm passionate about creating **command-line tools**, **developer utilities**, a
 ## Featured Projects
 
 ### [plank-reloaded](https://github.com/zquestz/plank-reloaded) ![Stars](https://img.shields.io/github/stars/zquestz/plank-reloaded?style=flat-square&color=yellow)
+
 **Lightweight Linux dock** - Modern, customizable dock for X11 desktops
 
-*Vala • 170+ stars • GTK themes support*
+_Vala • 170+ stars • GTK themes support_
 
 ### [omniauth-google-oauth2](https://github.com/zquestz/omniauth-google-oauth2) ![Stars](https://img.shields.io/github/stars/zquestz/omniauth-google-oauth2?style=flat-square&color=yellow)
+
 **OAuth2 strategy for Google** - Simplifying authentication for Ruby applications
 
-*Ruby • 1.5k+ stars • 400+ forks*
+_Ruby • 1.5k+ stars • 400+ forks_
 
 ### [s](https://github.com/zquestz/s) ![Stars](https://img.shields.io/github/stars/zquestz/s?style=flat-square&color=yellow)
+
 **Open a web search in your terminal** - Because why leave the command line?
 
-*Go • 2.5k+ stars • 120+ forks*
+_Go • 2.5k+ stars • 120+ forks_
 
 ### [fortunate](https://github.com/zquestz/fortunate) ![Stars](https://img.shields.io/github/stars/zquestz/fortunate?style=flat-square&color=yellow)
+
 **A beautiful motivation/fortune app for Linux and macOS**
 
-*Go • Clean, minimal implementation*
+_Go • Clean, minimal implementation_
 
 ## Tech Stack
 
@@ -50,9 +54,9 @@ Linux | macOS | Web
 
 ## GitHub Stats
 
-![Josh's GitHub Stats](https://github-readme-stats.vercel.app/api?username=zquestz&show_icons=true&theme=dark&bg_color=0d1117&border_color=30363d&icon_color=58a6ff&title_color=58a6ff&text_color=c9d1d9)
+![Josh's GitHub Stats](https://github-stats-extended.vercel.app/api?username=zquestz&show_icons=true&theme=dark&bg_color=0d1117&border_color=30363d&icon_color=58a6ff&title_color=58a6ff&text_color=c9d1d9)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=zquestz&layout=compact&theme=dark&bg_color=0d1117&border_color=30363d&title_color=58a6ff&text_color=c9d1d9)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=zquestz&layout=compact&theme=dark&bg_color=0d1117&border_color=30363d&title_color=58a6ff&text_color=c9d1d9)
 
 ## Achievements
 
@@ -78,6 +82,7 @@ If my projects have helped you or you'd like to support continued development of
 ## Let's Connect
 
 I'm always interested in collaborating on interesting projects, especially those involving:
+
 - Command-line utilities and developer tools
 - OAuth/authentication systems
 - Go applications and libraries
@@ -85,4 +90,4 @@ I'm always interested in collaborating on interesting projects, especially those
 
 ---
 
-*"The best tools are the ones that get out of your way"*
+_"The best tools are the ones that get out of your way"_
