@@ -73,12 +73,6 @@ Linux | macOS | Web
 
 **Tool Builder** - I see a problem, I build a solution (usually a CLI tool)
 
-## Support My Development
-
-If my projects have helped you or you'd like to support continued development of open source tools:
-
-[![Tip in Crypto](https://tip.md/badge.svg)](https://tip.md/zquestz)
-
 ## Let's Connect
 
 I'm always interested in collaborating on interesting projects, especially those involving:
